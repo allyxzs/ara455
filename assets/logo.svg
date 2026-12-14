@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Logotipo do ARA 455: cartão de ponto com relógio e sirene sobre placa verde de fábrica">
+  <rect x="6" y="6" width="228" height="228" rx="14" fill="#1d4d3b"/>
+  <rect x="6" y="6" width="228" height="228" rx="14" fill="none" stroke="#f4efe3" stroke-width="6"/>
+  <!-- cartão de ponto -->
+  <rect x="52" y="34" width="104" height="172" rx="5" fill="#fdf8ea" stroke="#cbbd93" stroke-width="4"/>
+  <circle cx="104" cy="56" r="11" fill="#1d4d3b" stroke="#cbbd93" stroke-width="3"/>
+  <!-- relógio de ponto no cartão: 08:00, troca de turno -->
+  <circle cx="104" cy="118" r="38" fill="#ffffff" stroke="#26302a" stroke-width="6"/>
+  <g stroke="#26302a" stroke-width="4">
+    <line x1="104" y1="86" x2="104" y2="94"/>
+    <line x1="104" y1="142" x2="104" y2="150"/>
+    <line x1="72" y1="118" x2="80" y2="118"/>
+    <line x1="128" y1="118" x2="136" y2="118"/>
+  </g>
+  <line x1="104" y1="118" x2="86" y2="130" stroke="#26302a" stroke-width="6" stroke-linecap="round"/>
+  <line x1="104" y1="118" x2="104" y2="92" stroke="#2e7d5b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="104" cy="118" r="5" fill="#c0392b"/>
+  <!-- furos do cartão -->
+  <g fill="#cbbd93">
+    <circle cx="72" cy="178" r="5"/>
+    <circle cx="96" cy="178" r="5"/>
+    <circle cx="120" cy="178" r="5"/>
+    <circle cx="72" cy="194" r="5"/>
+    <circle cx="96" cy="194" r="5"/>
+  </g>
+  <!-- sirene -->
+  <path d="M168 150 a26 26 0 0 1 52 0 z" fill="#c0392b" stroke="#f4efe3" stroke-width="4"/>
+  <ellipse cx="184" cy="136" rx="8" ry="6" fill="#ffbeb0"/>
+  <rect x="162" y="152" width="64" height="10" rx="3" fill="#26302a"/>
+  <!-- placa do número -->
+  <rect x="150" y="182" width="72" height="40" rx="5" fill="#d9a441" stroke="#f4efe3" stroke-width="4"/>
+  <text x="186" y="211" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="bold" fill="#1d4d3b">455</text>
+</svg>
