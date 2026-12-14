@@ -1,0 +1,17 @@
+{
+  "description": "Análise local de escalas de plantão (on-call) em TypeScript: cobertura, lacunas, sobreposições, sobrecarga, descanso curto e rodízio justo, sem enviar nome nenhum a serviço nenhum.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "license": "MIT",
+  "name": "ara455-turno",
+  "private": true,
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
